@@ -1,0 +1,1 @@
+![Joins SQL](http://diogenesjunior.com.br/joins.jpg)
